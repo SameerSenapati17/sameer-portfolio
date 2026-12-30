@@ -10,6 +10,7 @@ import {
   Copy,
 } from "lucide-react";
 import { SITE_CONFIG } from "@/data/portfolio";
+import { MagneticButton } from "@/components/MagneticButton";
 
 export function ContactSection() {
   const [copied, setCopied] = useState(false);
@@ -75,14 +76,16 @@ export function ContactSection() {
 
           {/* Large Circular CTA Button */}
           <div className="shrink-0 lg:pr-4">
-            <Link
-              href="/contact"
-              aria-label="Go to contact page"
-              className="group relative flex h-28 w-28 items-center justify-center rounded-full bg-[var(--accent)] text-[var(--accent-ink)] shadow-[0_14px_45px_var(--accent-glow)] transition-transform duration-300 hover:scale-105 sm:h-36 sm:w-36 lg:h-40 lg:w-40"
-            >
-              <span className="absolute inset-2.5 rounded-full border border-dashed border-current opacity-25 transition-transform duration-500 group-hover:rotate-45" />
-              <ArrowUpRight className="h-7 w-7 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-8 sm:w-8" />
-            </Link>
+            <MagneticButton strength={0.28}>
+              <Link
+                href="/contact"
+                aria-label="Go to contact page"
+                className="group relative flex h-28 w-28 items-center justify-center rounded-full bg-[var(--accent)] text-[var(--accent-ink)] shadow-[0_14px_45px_var(--accent-glow)] transition-transform duration-300 hover:scale-105 sm:h-36 sm:w-36 lg:h-40 lg:w-40"
+              >
+                <span className="absolute inset-2.5 rounded-full border border-dashed border-current opacity-25 transition-transform duration-500 group-hover:rotate-45" />
+                <ArrowUpRight className="h-7 w-7 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 sm:h-8 sm:w-8" />
+              </Link>
+            </MagneticButton>
           </div>
         </motion.div>
 
@@ -104,13 +107,15 @@ export function ContactSection() {
           {/* Right Action Buttons + Direct Email */}
           <div className="flex flex-col items-start gap-4 lg:items-end">
             <div className="flex flex-wrap items-center gap-3.5">
-              <Link
-                href="/contact"
-                className="inline-flex items-center gap-2.5 rounded-xl bg-[var(--ink)] px-6 py-3.5 text-[14px] font-semibold text-[var(--bg)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]"
-              >
-                Start a conversation
-                <ArrowRight className="h-4 w-4" />
-              </Link>
+              <MagneticButton strength={0.18}>
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2.5 rounded-xl bg-[var(--ink)] px-6 py-3.5 text-[14px] font-semibold text-[var(--bg)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[var(--accent)] hover:text-[var(--accent-ink)]"
+                >
+                  Start a conversation
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </MagneticButton>
 
               <Link
                 href="/projects"

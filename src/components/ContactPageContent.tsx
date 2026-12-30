@@ -237,26 +237,15 @@ export function ContactPageContent() {
                   X
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
-                {SITE_CONFIG.resumeUrl ? (
-                  <a
-                    href={SITE_CONFIG.resumeUrl}
-                    className="inline-flex items-center gap-2 rounded-xl border border-[var(--accent)] bg-[var(--accent)] px-4 py-2.5 text-[14px] font-semibold text-[var(--accent-ink)] transition-transform hover:-translate-y-0.5"
-                  >
-                    Résumé
-                    <ArrowDownToLine className="h-4 w-4" />
-                  </a>
-                ) : (
-                  <button
-                    type="button"
-                    disabled
-                    aria-disabled="true"
-                    title="Résumé PDF coming soon"
-                    className="inline-flex cursor-not-allowed items-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-2.5 text-[14px] font-medium text-[var(--ink-subtle)] opacity-75"
-                  >
-                    Résumé (Soon)
-                    <ArrowDownToLine className="h-4 w-4" />
-                  </button>
-                )}
+                <a
+                  href={SITE_CONFIG.resumeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-xl border border-[var(--accent)] bg-[var(--accent)] px-4 py-2.5 text-[14px] font-semibold text-[var(--accent-ink)] transition-transform hover:-translate-y-0.5"
+                >
+                  Résumé
+                  <ArrowDownToLine className="h-4 w-4" />
+                </a>
               </div>
             </div>
           </motion.div>

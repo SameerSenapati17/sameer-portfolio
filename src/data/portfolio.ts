@@ -118,7 +118,7 @@ export const SITE_CONFIG = {
   linkedinUrl: "https://www.linkedin.com/in/sameer-senapati-759b0528a/",
   xUrl: "https://x.com/justsameer17",
   kaggleUrl: "https://www.kaggle.com/sameersenapati",
-  resumeUrl: "", // Pending — add /resume.pdf to /public when ready
+  resumeUrl: "/resume.pdf", // Drop your resume.pdf into /public/resume.pdf — everything is already wired up
 
   // SEO
   siteUrl: "", // Pending — set once production deployment domain is verified
@@ -511,7 +511,7 @@ export const CREDENTIALS: CredentialCard[] = [
     items: [
       {
         heading: "B.Tech — Computer Science and Engineering",
-        detail: "Specialisation in Artificial Intelligence & Machine Learning · CGPA: 8.0/10",
+        detail: "Specialisation in Artificial Intelligence & Machine Learning",
         meta: "VIT Chennai, Chennai, India · Expected Graduation: 2027",
       },
       {

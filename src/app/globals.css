@@ -357,6 +357,46 @@ html[data-theme="light"] .profile-portrait-frame {
   .btn-sweep::before {
     transition-duration: 0.01ms !important;
   }
+
+  .skill-ticker-track {
+    animation: none !important;
+  }
+}
+
+/* Smooth infinite technology ticker for Skills section */
+@keyframes skill-marquee-left {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes skill-marquee-right {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.skill-ticker-mask {
+  mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.skill-ticker-track-left {
+  animation: skill-marquee-left 34s linear infinite;
+}
+
+.skill-ticker-track-right {
+  animation: skill-marquee-right 40s linear infinite;
+}
+
+.skill-ticker-row:hover .skill-ticker-track {
+  animation-play-state: paused;
 }
 
 /* Scrollbar refinement */
