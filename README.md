@@ -4,26 +4,9 @@ A modern, immersive and customizable developer portfolio built to showcase proje
 
 Designed with a focus on visual storytelling, smooth interactions, responsive layouts and thoughtful details — combining modern frontend engineering with creative motion and visual effects.
 
-**Live Demo:** [Add your deployed portfolio URL]
+🌐 **Live Demo:** [Visit Portfolio](YOUR_PORTFOLIO_URL)
 
----
-
-## Preview
-
-<!-- Replace these paths with actual screenshots from your project -->
-<!-- Recommended: add screenshots inside a public/screenshots or docs/screenshots folder -->
-
-| Hero | About & Skills |
-|:---:|:---:|
-| ![Hero Preview](./docs/screenshots/hero.png) | ![About Preview](./docs/screenshots/about.png) |
-
-| Projects | Contact |
-|:---:|:---:|
-| ![Projects Preview](./docs/screenshots/projects.png) | ![Contact Preview](./docs/screenshots/contact.png) |
-
----
-
-## Features
+## ✨ Features
 
 ### Interactive Experience
 - Animated hero section with a dynamic background.
@@ -48,15 +31,13 @@ Designed with a focus on visual storytelling, smooth interactions, responsive la
 - **Contact:** Contact information and social links.
 
 ### Developer Experience
-- Component-based architecture.
-- Reusable UI components.
+- Reusable and component-based architecture.
 - Structured project content for easier customization.
 - Deployment-ready configuration.
 - Support for reduced-motion preferences.
 
----
 
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Technology | Purpose |
 |---|---|
@@ -68,9 +49,7 @@ Designed with a focus on visual storytelling, smooth interactions, responsive la
 | Lucide | Interface icons |
 | Vercel | Deployment and hosting |
 
----
-
-## Getting Started
+## 🚀 Getting Started
 
 Follow these steps to run the project locally.
 
@@ -79,40 +58,38 @@ Follow these steps to run the project locally.
 Make sure you have installed:
 
 - Node.js (LTS recommended)
-- npm, pnpm or another compatible package manager
+- npm
 - Git
 
 ### 1. Clone the repository
 
-\`\`\`bash
+```bash
 git clone https://github.com/SameerSenapati17/YOUR-REPOSITORY.git
 cd YOUR-REPOSITORY
-\`\`\`
+```
 
 ### 2. Install dependencies
 
-\`\`\`bash
+```bash
 npm install
-\`\`\`
+```
 
 ### 3. Start the development server
 
-\`\`\`bash
+```bash
 npm run dev
-\`\`\`
+```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ### 4. Create a production build
 
-\`\`\`bash
+```bash
 npm run build
 npm run start
-\`\`\`
+```
 
----
-
-## Customization
+## 🎨 Customization
 
 This project is designed to be adapted to your own identity and preferences.
 
@@ -120,7 +97,7 @@ This project is designed to be adapted to your own identity and preferences.
 Update your name, introduction, location, social links and contact information in the project's configuration and content files.
 
 ### Projects
-Replace the sample project content with your own:
+Replace the project content with your own:
 - Project name and description
 - Technologies used
 - Repository links
@@ -128,19 +105,15 @@ Replace the sample project content with your own:
 - Screenshots and preview images
 
 ### Skills and Experience
-Update the relevant content to reflect your own technical skills, work experience, education and achievements.
+Update the relevant content to reflect your technical skills, work experience, education and achievements.
 
 ### Themes
-Customize the theme variables to create your own light and dark color palettes. Keep theme-dependent components connected to the shared design tokens for consistent styling.
+Customize the theme variables to create your own light and dark color palettes. Keep theme-dependent components connected to shared design tokens for consistency.
 
 ### Images and Assets
 Replace the profile image, project thumbnails, logos and other media with your own assets.
 
-> File locations and configuration names may vary depending on the version of the project.
-
----
-
-## Deployment
+## 🌍 Deployment
 
 The project can be deployed using [Vercel](https://vercel.com/).
 
@@ -148,13 +121,12 @@ The project can be deployed using [Vercel](https://vercel.com/).
 2. Import the repository into Vercel.
 3. Configure the project settings.
 4. Deploy the application.
-5. Add a custom domain through the Vercel project settings if desired.
+5. Add a custom domain through Vercel project settings if desired.
 
 For additional information, refer to the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
 
----
 
-## Contributing
+## 🤝 Contributing
 
 Contributions, suggestions and improvements are welcome.
 
@@ -168,17 +140,14 @@ If you find an issue or have an idea that could improve the project:
 
 For major changes, consider opening an issue first to discuss the proposed improvement.
 
----
 
-## Acknowledgements
+## 🙌 Acknowledgements
 
 This project draws inspiration from creative developer portfolios, interactive web experiences and the open-source frontend community.
 
-Credits and attribution should be retained for any third-party components, assets or effects incorporated into the project. Refer to their respective licenses and usage terms.
+Credits and attribution should be retained for third-party components, assets and effects incorporated into the project. Refer to their respective licenses and usage terms.
 
----
-
-## Author
+## 👨‍💻 Author
 
 **Sameer Senapati**
 
@@ -186,11 +155,8 @@ AI & ML Engineer · Full-Stack Developer
 
 - GitHub: [@SameerSenapati17](https://github.com/SameerSenapati17)
 - LinkedIn: [Sameer Senapati](https://www.linkedin.com/in/sameer-senapati-759b0528a/)
-- Portfolio: [Add your live website URL]
 
----
-
-## License
+## 📄 License
 
 See the [LICENSE](./LICENSE) file for the applicable license and usage permissions.
 
